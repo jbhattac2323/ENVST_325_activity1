@@ -33,13 +33,19 @@ highPeaks[,1]
 
 #homework ----
 #in class prompts
+#Prompt 1
 depth <-c(2.5, 3.5, 4.5)
 depth_cm<- depth*2.54
 
+#Prompt 2
 name <- c("Mount Haystack","Mount Skylight","Dix Mountain", "Gray Peak")
 
 eleva<- c(4960,4926,4857,4840) #ft
 asc<- c(3570,4265,2800,4178) #ft
-roundtrip<-c(17.8,17.9,13.2,16) #mi
+round<-c(17.8,17.9,13.2,16) #mi
 
-difficult <-
+difficult <- data.frame(name=name,elevation_ft=eleva,ascent_ft=asc,roundtrip_mi=round)
+
+#Prompt 3: C to F
+temps_c=c(-44,0,20,25)
+temps_f= 1.8*temps_c+32

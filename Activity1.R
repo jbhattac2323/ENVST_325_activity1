@@ -49,3 +49,10 @@ difficult <- data.frame(name=name,elevation_ft=eleva,ascent_ft=asc,roundtrip_mi=
 #Prompt 3: C to F
 temps_c=c(-44,0,20,25)
 temps_f= 1.8*temps_c+32
+
+
+#Q1:Convert the elevation of the high peaks data frame (from above) from feet to meters in R.
+highPeaks$elevmeters<- highPeaks$elev/3.281 #new column so that I dont overwrite
+
+#Q3: Create a variable that isolates the row with the longest round trip length.
+longestroundtrip <- difficult[2,]

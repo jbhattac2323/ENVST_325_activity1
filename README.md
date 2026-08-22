@@ -1,26 +1,19 @@
 # R Fundamentals for Environmental Data
 
-An introductory R exercise covering vectorized calculations, unit conversion, data-frame construction, and row/column selection with Adirondack High Peaks data.
+This is one of my first R exercises. It uses Adirondack High Peaks data to practice calculations, unit conversion, data frames, indexing, and subsetting.
 
-## What this project demonstrates
+## What the script does
 
-- Vectorized arithmetic and temperature, distance, and elevation conversions
-- Building a tidy tabular dataset from related vectors
-- Adding derived variables without overwriting source measurements
-- Basic indexing and subsetting for a targeted analytical question
+- Converts temperature, distance, and elevation units with vectorized arithmetic
+- Builds a data frame from related vectors
+- Adds calculated columns without replacing the original values
+- Creates a second table for difficult hikes
+- Finds the route with the longest round trip
 
-## Analysis
-
-[`Activity1.R`](Activity1.R) creates a small High Peaks dataset, converts elevation from feet to meters, builds a second dataset describing difficult hikes, and isolates the route with the longest round trip.
-
-## Run locally
-
-This script uses only base R.
+The analysis is in [`Activity1.R`](Activity1.R) and uses only base R.
 
 ```bash
 Rscript Activity1.R
 ```
 
-## Portfolio context
-
-This is a foundational exercise rather than a finished research project. The later repositories in this series extend these ideas to joins, quality control, regression diagnostics, and time-series forecasting.
+This is a fundamentals exercise, not a research project. I keep it here to show the starting point before the later work on joins, sensor quality, regression, and time series.

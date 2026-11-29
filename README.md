@@ -15,5 +15,3 @@ The analysis is in [`Activity1.R`](Activity1.R) and uses only base R.
 ```bash
 Rscript Activity1.R
 ```
-
-This is a fundamentals exercise, not a research project. I keep it here to show the starting point before the later work on joins, sensor quality, regression, and time series.
